@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.8](https://github.com/nabeken/go-github-apps/compare/v0.2.7...v0.2.8) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency nabeken/go-github-apps to v0.2.7 ([#323](https://github.com/nabeken/go-github-apps/issues/323)) ([f4a7fa0](https://github.com/nabeken/go-github-apps/commit/f4a7fa009a663221ead3e70702298f9e355ee196))
+* **deps:** update github-actions ([#326](https://github.com/nabeken/go-github-apps/issues/326)) ([6348698](https://github.com/nabeken/go-github-apps/commit/6348698b3f43d458b0622a1157be5333e3c5fdf3))
+* **deps:** update go to v1.27.4 ([#324](https://github.com/nabeken/go-github-apps/issues/324)) ([a6771cc](https://github.com/nabeken/go-github-apps/commit/a6771cc74368eb7ad345ed67d6c6df9d15f00510))
+* **deps:** update go to v1.27.5 ([#328](https://github.com/nabeken/go-github-apps/issues/328)) ([11a28ab](https://github.com/nabeken/go-github-apps/commit/11a28abb3b13134d496058ca7cb530d67db857c6))
+
 ## [0.2.7](https://github.com/nabeken/go-github-apps/compare/v0.2.6...v0.2.7) (2026-11-08)
 
 
