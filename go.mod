@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/bradleyfalzon/ghinstallation/v2 v2.19.0
 	github.com/google/go-github/v93 v93.0.0
-	github.com/k0kubun/pp/v3 v3.5.6
+	github.com/k0kubun/pp/v3 v3.5.7
 )
 
 require (
